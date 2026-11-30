@@ -1,359 +1,68 @@
-<div align="center">
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=raahuldatta"><img src="https://www.gitskins.com/api/section/hero?username=raahuldatta&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F150013864%3Fu%3Dde3b656fb7983e85ff1e97a8573a3f473f80583d%26v%3D4" alt="raahuldatta hero visual" /></a>
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Raahul%20Datta%20Nidumoru&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20AI%2FML%20%7C%20Full%20Stack&descAlignY=55&descSize=18" width="100%"/>
+<p align="center"><b>raahuldatta</b> · Frontend or full-stack engineer<br/><sub>Full-Stack Developer | Java, TypeScript &amp; Python | Building projects in AI, Cloud &amp; DevOps</sub></p>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=760&lines=Building+reliable%2C+evidence-grounded+AI+systems;FastAPI+%7C+Next.js+%7C+PostgreSQL+%7C+AWS;GenAI+%2F+RAG+%2F+Agentic+Systems+Engineer;Final-Year+CSE+%40+KL+University" alt="Typing SVG" />
-</a>
+<p align="center"><a href="https://github.com/raahuldatta">GitHub</a></p>
 
+<details open>
+<summary><b>📌 Top projects</b></summary>
 <br/>
 
-<img src="https://img.shields.io/badge/B.Tech-Computer%20Science%20Engineering-6D28D9?style=flat-square&labelColor=1a1a2e"/>
-<img src="https://img.shields.io/badge/CGPA-8.21%2F10-7C3AED?style=flat-square&labelColor=1a1a2e"/>
-<img src="https://img.shields.io/badge/Graduating-2027-8B5CF6?style=flat-square&labelColor=1a1a2e"/>
-<img src="https://img.shields.io/badge/Location-Hyderabad%2C%20India-4C1D95?style=flat-square&labelColor=1a1a2e"/>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=raahuldatta&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F150013864%3Fu%3Dde3b656fb7983e85ff1e97a8573a3f473f80583d%26v%3D4" alt="raahuldatta projects visual" />
+</p>
 
-<br/><br/>
-
-<a href="https://github.com/raahuldatta"><img src="https://img.shields.io/badge/GitHub-8B5CF6?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1a2e"/></a>
-<a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1a2e"/></a>
-<a href="https://linkedin.com/in/raahuldatta"><img src="https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1a2e"/></a>
-<a href=""><img src="https://img.shields.io/badge/Portfolio-A78BFA?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1a1a2e"/></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=raahuldatta&style=flat-square&color=8b5cf6&label=Profile+Views"/>
-<img src="https://img.shields.io/github/followers/raahuldatta?style=flat-square&color=7c3aed&labelColor=1a1a2e&label=Followers"/>
-<img src="https://img.shields.io/github/stars/raahuldatta?style=flat-square&color=6d28d9&labelColor=1a1a2e&label=Stars"/>
-
-</div>
-
-<br/>
-
----
-
-## <img src="https://img.shields.io/badge/-About%20Me-8B5CF6?style=flat-square"/>
-
-I'm **Raahul Datta Nidumoru**, a final-year Computer Science Engineering student at **KL University, Hyderabad**, building production-grade software at the intersection of **backend engineering, cloud infrastructure, and applied AI**.
-
-My work centers on shipping systems that are **reliable, observable, and evidence-grounded** — from FastAPI microservices and containerized deployments on AWS, to Retrieval-Augmented Generation pipelines and multi-model AI arbitration systems. I care about correctness as much as capability: systems that don't just generate answers, but justify them.
-
-I approach engineering with a **product mindset** — shipping end-to-end, from data model to deployment pipeline — while treating AI components as infrastructure to be tested, guarded, and monitored, not black boxes to be trusted blindly.
-
-<br/>
-
-**🎯 Open To**
-
-<div align="left">
-
-<img src="https://img.shields.io/badge/Software%20Engineer-New%20Grad%202027-8B5CF6?style=flat-square&labelColor=1a1a2e"/>
-<img src="https://img.shields.io/badge/Backend%20Engineering-7C3AED?style=flat-square&labelColor=1a1a2e"/>
-<img src="https://img.shields.io/badge/AI%2FML%20Engineering-6D28D9?style=flat-square&labelColor=1a1a2e"/>
-<img src="https://img.shields.io/badge/Full%20Stack%20Roles-A78BFA?style=flat-square&labelColor=1a1a2e"/>
-
-</div>
-
-<br/>
-
----
-
-## <img src="https://img.shields.io/badge/-Tech%20Stack-8B5CF6?style=flat-square"/>
-
-<div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=python,js,ts,java,c&theme=dark"/>
-
-<sub>Python · JavaScript · TypeScript · Java · C</sub>
-
-<br/><br/>
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind&theme=dark"/>
-
-<sub>React · Next.js · HTML5 · CSS3 · Tailwind CSS</sub>
-
-<br/><br/>
-
-**Backend & Databases**
-
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,postgres,mongodb&theme=dark"/>
-
-<sub>FastAPI · Node.js · Express · PostgreSQL · MongoDB</sub>
-
-<br/><br/>
-
-**Cloud, DevOps & Tooling**
-
-<img src="https://skillicons.dev/icons?i=aws,azure,docker,githubactions,git,github,linux,postman&theme=dark"/>
-
-<sub>AWS · Azure · Docker · GitHub Actions · Git · GitHub · Linux · Postman</sub>
-
-</div>
-
-<br/>
-
----
-
-## <img src="https://img.shields.io/badge/-AI%2FML%20Expertise-8B5CF6?style=flat-square"/>
-
-<div align="center">
-
-| Domain | Proficiency | Details |
-|:--|:--:|:--|
-| **Retrieval-Augmented Generation (RAG)** | ⭐⭐⭐⭐ | Built RAG pipelines with Next.js + Node.js for context-grounded generation |
-| **LLM Integration** | ⭐⭐⭐⭐ | Production integration of OpenAI GPT-4o and Google Gemini into live systems |
-| **Agentic Systems** | ⭐⭐⭐ | Designing multi-step, tool-calling agents with human-in-the-loop approval gates |
-| **Multi-Model Arbitration** | ⭐⭐⭐ | Architecting systems that route queries across LLMs and judge/arbitrate outputs |
-| **AI Guardrails & Safety** | ⭐⭐⭐ | Hallucination detection, schema validation, and RBAC for AI-generated queries |
-| **On-Device / Edge AI** | ⭐⭐⭐ | NPU-accelerated local inference for zero-data-leaving-device RAG assistants |
-| **Observability for AI Systems** | ⭐⭐⭐ | Log/trace aggregation and root-cause analysis pipelines for production incidents |
-
-</div>
-
-<br/>
-
----
-
-## <img src="https://img.shields.io/badge/-Featured%20Projects-8B5CF6?style=flat-square"/>
-
-<details>
-<summary><b>🧠 Ember — AI Incident Response Engineer</b></summary>
-<br/>
-
-An AI system that investigates production incidents end-to-end: aggregates alerts, analyzes logs and traces, checks recent deployments, searches historical incidents, identifies root cause, and generates a structured remediation report — with mandatory human approval before any action is taken.
-
-| Attribute | Detail |
-|:--|:--|
-| **Stack** | Python, FastAPI, LangGraph, PostgreSQL, OpenTelemetry, LLM Orchestration |
-| **Scale** | Multi-agent pipeline across alerting, log analysis, and historical-incident retrieval |
-| **Performance** | Structured multi-step reasoning with traceable intermediate steps |
-| **Security** | Human-in-the-loop approval gate before any remediation action |
-| **Impact** | Demonstrates GenAI + backend engineering + production infra in one system |
-| **Repository** |https://github.com/raahuldatta/Ember|
-
-Designed to combine agentic reasoning, tool calling, and observability into a single evidence-backed incident response workflow rather than a black-box "AI suggestion" layer.
+- [DNA-Sequencing-using-Machine-Learning-and-Deep-Learning-Algorithms](https://github.com/raahuldatta/DNA-Sequencing-using-Machine-Learning-and-Deep-Learning-Algorithms) · ★ 1 — DNA Sequence Classification using Machine Learning and Deep Learning Algorithms across Human, Chimpa
+- [WotNot_whatsApp](https://github.com/raahuldatta/WotNot_whatsApp) · ★ 1 — A comprehensive WhatsApp Business API integration platform for sending messages, managing contacts, 
+- [Lumora](https://github.com/raahuldatta/Lumora) · ★ 1 — Lumora.ai is an autonomous trading application built on Gemini AI. It monitors market sentiment in r
+- [Watchify](https://github.com/raahuldatta/Watchify) · ★ 1 — AI-powered movie recommendation platform built with Next.js, React, TypeScript, and TMDb/IMDb APIs. 
+- [Ember](https://github.com/raahuldatta/Ember) · ★ 1 — A First-Pass Investigation Workspace for On-Call Engineers  Ember aggregates incidents, drafts evide
+- [PulseAPI](https://github.com/raahuldatta/PulseAPI) · ★ 1 — PulseAPI classifies text into positive, negative, or neutral sentiment with confidence scores, using
 
 </details>
 
 <details>
-<summary><b>🔐 Vaultmind — On-Device RAG Knowledge Assistant</b></summary>
+<summary><b>🧰 Stack</b></summary>
 <br/>
 
-A local-first RAG system that indexes a developer's own codebase and documentation, then answers technical questions using an NPU-accelerated small language model — with zero data ever leaving the device. Built for the **Snapdragon AI Lab Build & Present Challenge** (Qualcomm, via Unstop).
-
-| Attribute | Detail |
-|:--|:--|
-| **Stack** | On-device RAG, local embeddings, NPU-accelerated small LLM |
-| **Scale** | Optimized for Snapdragon-powered HP PCs |
-| **Performance** | Local inference — no network round-trip required |
-| **Security** | 100% on-device processing; no data leaves the machine |
-| **Impact** | Privacy-first developer tooling for codebase Q&A |
-| **Repository** | *Add repo link* |
-
-Purpose-built for developers who need fast, private answers about their own code without sending proprietary source to a third-party API.
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=raahuldatta&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F150013864%3Fu%3Dde3b656fb7983e85ff1e97a8573a3f473f80583d%26v%3D4" alt="raahuldatta stack visual" />
+</p>
 
 </details>
 
 <details>
-<summary><b>🤖 Verdikt - An LLM Arbitration System</b> <i>(in development)</i></summary>
+<summary><b>📊 By the numbers</b></summary>
 <br/>
 
-A system that routes incoming queries to multiple LLMs in parallel and arbitrates between their outputs to select or synthesize the most reliable response.
+<b>9</b> public repositories, <b>6</b> stars, <b>64</b> contributions in the last year, a longest streak of <b>4</b> days and <b>3</b> followers.
 
-| Attribute | Detail |
-|:--|:--|
-| **Stack** | Multi-LLM routing layer, API orchestration, notification system |
-| **Scale** | Designed for multi-provider LLM fan-out and judging |
-| **Performance** | Comparative evaluation across model outputs |
-| **Security** | Provider-isolated API key handling |
-| **Impact** | Reduces single-model failure risk via cross-model arbitration |
-| **Repository** | *Add repo link* |
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=raahuldatta&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F150013864%3Fu%3Dde3b656fb7983e85ff1e97a8573a3f473f80583d%26v%3D4" alt="raahuldatta stats visual" />
+</p>
 
 </details>
 
 <details>
-<summary><b>🛡️ Quardian — Secure Text-to-SQL Guardrails System</b> <i>(in development)</i></summary>
+<summary><b>🟩 Activity</b></summary>
 <br/>
 
-A secure desktop application that converts natural language into SQL with guardrails: hallucination detection, schema validation, role-based access control, and query performance analytics.
-
-| Attribute | Detail |
-|:--|:--|
-| **Stack** | Text-to-SQL engine, RBAC layer, desktop application shell |
-| **Scale** | Designed as a standalone downloadable desktop app |
-| **Performance** | Real-time query logging and performance analytics |
-| **Security** | Hallucination detection, schema validation, role-based access control |
-| **Impact** | Enables safe natural-language database querying in secured environments |
-| **Repository** | *Add repo link* |
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=raahuldatta&theme=neon" alt="raahuldatta contribution activity" />
+</p>
 
 </details>
 
 <details>
-<summary><b>⚙️ WotNot — Microservices Platform</b></summary>
+<summary><b>👋 Say hello</b></summary>
 <br/>
 
-| Attribute | Detail |
-|:--|:--|
-| **Stack** | FastAPI microservices, OAuth 2.0, PostgreSQL |
-| **Scale** | Multi-service architecture with secured inter-service auth |
-| **Performance** | Decoupled services for independent scaling |
-| **Security** | OAuth 2.0-based authentication and authorization |
-| **Impact** | Backend architecture demonstrating microservices best practices |
-| **Repository** | [https://github.com/raahuldatta/WotNot_whatsApp|
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=raahuldatta&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F150013864%3Fu%3Dde3b656fb7983e85ff1e97a8573a3f473f80583d%26v%3D4" alt="raahuldatta social visual" />
+</p>
 
 </details>
 
-<details>
-<summary><b>🧩 SynapseLab — RAG-Powered Application</b></summary>
-<br/>
-
-| Attribute | Detail |
-|:--|:--|
-| **Stack** | Next.js, Node.js, RAG Pipelines |
-| **Scale** | Full-stack app with integrated retrieval-augmented generation |
-| **Performance** | Context-grounded response generation |
-| **Security** | Standard API-layer access control |
-| **Impact** | Applied RAG in a production-style full-stack setting |
-| **Repository** | https://github.com/raahuldatta/SynapseLab-updated |
-
-</details>
-
-<details>
-<summary><b>👁️ Watchify</b></summary>
-<br/>
-
-| Attribute | Detail |
-|:--|:--|
-| **Stack** | Next.js 15, React 19, TypeScript, Tailwind CSS, Redux Toolkit, Radix UI / shadcn/ui, TMDb & IMDb APIs|
-| **Scale** | Full-stack app spanning search, filtering, and recommendation across a multi-thousand-title movie catalog via TMDb/IMDb|
-| **Performance** |Real-time movie data fetched live from external APIs rather than static datasets, with a responsive UI across screen sizes|
-| **Security** |API keys isolated via environment variables (.env.local), never committed to source|
-| **Impact** |Personalized, content-based movie discovery combining genre/language/metadata filtering with similarity-based recommendation logic|
-| **Repository** |https://github.com/raahuldatta/Watchify|
-
-</details>
-
-<br/>
-
----
-
-## <img src="https://img.shields.io/badge/-Experience-8B5CF6?style=flat-square"/>
-
-**Full Stack Developer Intern** · Redgates IT Solution
-`Jun 2026 – Aug 2026`
-
-Completed a 3-month full stack development internship, working on a salon service application under the guidance of the Managing Director.
-
-- Built and iterated on a full stack salon service application
-- Collaborated directly with company leadership on feature scope
-- Worked across the stack from data model to UI
-
-`FastAPI` `Full Stack Development` `Product Iteration`
-
-<br/>
-
-**Full Stack Developer Intern** · AD-X LIVE Private Limited
-`Jan 2026 – Apr 2026`
-
-Completed a 3-month hybrid full stack development internship based in Gachibowli, Hyderabad.
-
-- Delivered full stack features in a hybrid work environment
-- Worked within an established engineering codebase and workflow
-
-`Full Stack Development` `Hybrid Engineering`
-
-<br/>
----
-
-## <img src="https://img.shields.io/badge/-Achievements-8B5CF6?style=flat-square"/>
-
-<div align="center">
-
-| Recognition | Details |
-|:--|:--|
-| 🏆 Snapdragon AI Lab Build & Present Challenge | Building **Vaultmind**, an on-device RAG assistant (Qualcomm, via Unstop) |
-| ☁️ AWS Certified Cloud Practitioner | Certified in core AWS cloud concepts and services |
-| 🎓 Academic Standing | CGPA 8.21/10, Final-Year CSE, KL University |
-
-</div>
-
-<br/>
-
----
-
-## <img src="https://img.shields.io/badge/-Certifications-8B5CF6?style=flat-square"/>
-
-**AWS**
-
-<img src="https://img.shields.io/badge/AWS%20Certified%20Cloud%20Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-
-<br/><br/>
-
-*Additional certifications in progress — updated as completed.*
-
-<br/>
-
----
-
-## <img src="https://img.shields.io/badge/-Coding%20Profiles-8B5CF6?style=flat-square"/>
-
-<div align="center">
-
-<a href="https://leetcode.com/raahuldatta"><img src="https://img.shields.io/badge/LeetCode-8B5CF6?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=1a1a2e"/></a>
-<a href="https://www.codechef.com/users/raahuldatta"><img src="https://img.shields.io/badge/CodeChef-A78BFA?style=for-the-badge&logo=codechef&logoColor=white&labelColor=1a1a2e"/></a>
-
-</div>
-
-## <img src="https://img.shields.io/badge/-Current%20Focus-8B5CF6?style=flat-square"/>
-
-```yaml
-current_focus:
-  learning:
-    - Advanced agentic AI system design (LangGraph, multi-step reasoning)
-    - Model evaluation and structured AI reasoning pipelines
-    - Deep learning fundamentals
-  building:
-    - Ember — AI Incident Response Engineer
-    - Vaultmind — On-device RAG assistant (Snapdragon AI Lab Challenge)
-    - LLM Arbitration System
-    - Quardian — Secure Text-to-SQL Guardrails System
-  exploring:
-    - On-device / edge AI inference
-    - AI guardrails, hallucination detection, and RBAC for AI systems
-    - Production observability for AI-driven systems
-  open_to:
-    - Full-time Software Engineer roles (2027 grad)
-    - Backend Engineering
-    - AI / ML Engineering
-    - Full Stack Engineering
-```
-
-<br/>
-
----
-
-## <img src="https://img.shields.io/badge/-Connect-8B5CF6?style=flat-square"/>
-
-<div align="center">
-
-<a href="mailto:raahuldatta@gmail.com"><img src="https://img.shields.io/badge/Gmail-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1a2e"/></a>
-<a href="https://linkedin.com/in/raahuldatta"><img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1a2e"/></a>
-<a href="https://github.com/raahuldatta"><img src="https://img.shields.io/badge/GitHub-6D28D9?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1a2e"/></a>
-<a href="https://raahuldatta.vercel.app"><img src="https://img.shields.io/badge/Portfolio-A78BFA?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1a1a2e"/></a>
-
-</div>
-
-<br/>
-
----
-
-<div align="center">
-
-<i>"Systems that don't just answer — they justify."</i>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=20,11,6&height=120&section=footer" width="100%"/>
-
-</div>
+<p align="center"><sub>raahuldatta · Everything hub generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=raahuldatta">GitSkins</a></sub></p>
