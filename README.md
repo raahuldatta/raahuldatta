@@ -1,68 +1,28 @@
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=raahuldatta"><img src="https://www.gitskins.com/api/section/hero?username=raahuldatta&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F150013864%3Fu%3Dde3b656fb7983e85ff1e97a8573a3f473f80583d%26v%3D4" alt="raahuldatta hero visual" /></a>
-</p>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=raahuldatta"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-tank?username=raahuldatta&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-tank?username=raahuldatta&mode=dark&v=2026-11-11" width="100%" alt="raahuldatta's repositories as an aquarium" />
+</picture></a>
 
-<p align="center"><b>raahuldatta</b> · Frontend or full-stack engineer<br/><sub>Full-Stack Developer | Java, TypeScript &amp; Python | Building projects in AI, Cloud &amp; DevOps</sub></p>
+<sub>Every fish is one of my repositories; the big ones have the most stars.</sub>
 
-<p align="center"><a href="https://github.com/raahuldatta">GitHub</a></p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-about?username=raahuldatta&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-about?username=raahuldatta&mode=dark&v=2026-11-11" width="100%" alt="About raahuldatta: Full-Stack Developer | Java, TypeScript &amp;amp; Python | Building projects in AI, Cloud &amp;amp; DevOps" />
+</picture>
 
-<details open>
-<summary><b>📌 Top projects</b></summary>
-<br/>
+<a href="https://github.com/raahuldatta/DNA-Sequencing-using-Machine-Learning-and-Deep-Learning-Algorithms"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=raahuldatta&i=0&r=DNA-Sequencing-using-Machine-Learning-and-Deep-Learning-Algorithms&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=raahuldatta&i=0&r=DNA-Sequencing-using-Machine-Learning-and-Deep-Learning-Algorithms&mode=dark&v=2026-11-11" width="49%" alt="DNA-Sequencing-using-Machine-Learning-and-Deep-Learning-Algorithms: DNA Sequence Classification using Machine Learning and Deep Learning Algorithms across Human, Chimpanzee, and Dog genomes." /></picture></a> <a href="https://github.com/raahuldatta/WotNot_whatsApp"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=raahuldatta&i=1&r=WotNot_whatsApp&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=raahuldatta&i=1&r=WotNot_whatsApp&mode=dark&v=2026-11-11" width="49%" alt="WotNot_whatsApp: A comprehensive WhatsApp Business API integration platform for sending messages, managing contacts, running broadcast campaigns, and syncing WooCommerce data — built with FastAPI, Vue.js, and Clerk authentication." /></picture></a>
+<a href="https://github.com/raahuldatta/Lumora"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=raahuldatta&i=2&r=Lumora&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=raahuldatta&i=2&r=Lumora&mode=dark&v=2026-11-11" width="49%" alt="Lumora: Lumora.ai is an autonomous trading application built on Gemini AI. It monitors market sentiment in real time, interpreting news, trends, and data signals to generate actionable trading insights. Using this analysis, Lumora.ai autonomously manages a mock portfolio — simulating buy, sell, and hold decisions — so users can observe AI-driven trading st" /></picture></a> <a href="https://github.com/raahuldatta/Watchify"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=raahuldatta&i=3&r=Watchify&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=raahuldatta&i=3&r=Watchify&mode=dark&v=2026-11-11" width="49%" alt="Watchify: AI-powered movie recommendation platform built with Next.js, React, TypeScript, and TMDb/IMDb APIs. Discover, search, filter, and get personalized movie recommendations through a modern responsive UI." /></picture></a>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=raahuldatta&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F150013864%3Fu%3Dde3b656fb7983e85ff1e97a8573a3f473f80583d%26v%3D4" alt="raahuldatta projects visual" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-stack?username=raahuldatta&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-stack?username=raahuldatta&mode=dark&v=2026-11-11" width="100%" alt="Languages: TypeScript, Vue, Python, JavaScript, CSS, Jupyter Notebook" />
+</picture>
 
-- [DNA-Sequencing-using-Machine-Learning-and-Deep-Learning-Algorithms](https://github.com/raahuldatta/DNA-Sequencing-using-Machine-Learning-and-Deep-Learning-Algorithms) · ★ 1 — DNA Sequence Classification using Machine Learning and Deep Learning Algorithms across Human, Chimpa
-- [WotNot_whatsApp](https://github.com/raahuldatta/WotNot_whatsApp) · ★ 1 — A comprehensive WhatsApp Business API integration platform for sending messages, managing contacts, 
-- [Lumora](https://github.com/raahuldatta/Lumora) · ★ 1 — Lumora.ai is an autonomous trading application built on Gemini AI. It monitors market sentiment in r
-- [Watchify](https://github.com/raahuldatta/Watchify) · ★ 1 — AI-powered movie recommendation platform built with Next.js, React, TypeScript, and TMDb/IMDb APIs. 
-- [Ember](https://github.com/raahuldatta/Ember) · ★ 1 — A First-Pass Investigation Workspace for On-Call Engineers  Ember aggregates incidents, drafts evide
-- [PulseAPI](https://github.com/raahuldatta/PulseAPI) · ★ 1 — PulseAPI classifies text into positive, negative, or neutral sentiment with confidence scores, using
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-log?username=raahuldatta&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-log?username=raahuldatta&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-</details>
+<a href="https://github.com/raahuldatta">GitHub</a>
 
-<details>
-<summary><b>🧰 Stack</b></summary>
-<br/>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=raahuldatta&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F150013864%3Fu%3Dde3b656fb7983e85ff1e97a8573a3f473f80583d%26v%3D4" alt="raahuldatta stack visual" />
-</p>
-
-</details>
-
-<details>
-<summary><b>📊 By the numbers</b></summary>
-<br/>
-
-<b>9</b> public repositories, <b>6</b> stars, <b>64</b> contributions in the last year, a longest streak of <b>4</b> days and <b>3</b> followers.
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=raahuldatta&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F150013864%3Fu%3Dde3b656fb7983e85ff1e97a8573a3f473f80583d%26v%3D4" alt="raahuldatta stats visual" />
-</p>
-
-</details>
-
-<details>
-<summary><b>🟩 Activity</b></summary>
-<br/>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=raahuldatta&theme=neon" alt="raahuldatta contribution activity" />
-</p>
-
-</details>
-
-<details>
-<summary><b>👋 Say hello</b></summary>
-<br/>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=raahuldatta&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F150013864%3Fu%3Dde3b656fb7983e85ff1e97a8573a3f473f80583d%26v%3D4" alt="raahuldatta social visual" />
-</p>
-
-</details>
-
-<p align="center"><sub>raahuldatta · Everything hub generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=raahuldatta">GitSkins</a></sub></p>
+<sub>Aquarium · fish are repos, seaweed is contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=raahuldatta">GitSkins</a></sub>
