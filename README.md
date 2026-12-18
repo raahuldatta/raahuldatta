@@ -1,6 +1,12 @@
 <!-- ═══════════════════════  THE MISCHIEF REALM OF RAAHULDATTA  ═══════════════════════ -->
 
 <p align="center">
+  <img src="assets/yggdrasil-stars.gif" width="100%" alt="Pixel-art Yggdrasil: my starred projects glow as golden fruit on its branches, while the projects I draw from (hindsight, ponytail, garden-skills) form its roots" />
+  <br/>
+  <sub><i>Yggdrasil of the Stars: my own realms bloom in gold, and the roots I draw power from glow below.</i></sub>
+</p>
+
+<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0a0f0a,40:0e3b1f,75:1f6b3a,100:d4af37&height=240&section=header&text=RAAHULDATTA&fontColor=e8d27a&fontSize=62&fontAlignY=38&desc=God%20of%20Mischief%20%E2%80%A2%20Sorcerer%20of%20the%20Stack&descAlignY=60&descSize=18&animation=twinkling&stroke=d4af37&strokeWidth=1" width="100%" alt="Header" />
 </p>
 
