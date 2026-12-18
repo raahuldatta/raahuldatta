@@ -22,30 +22,42 @@
 
 ---
 
-## 🐍 WHO STANDS BEFORE YOU
+## 🕰️ VARIANT CASE FILE
 
-> *"You came here looking for a developer. How charming. You found a CS undergrad shapeshifting into a backend, cloud & GenAI engineer, armed with a terminal and a few tricks."*
+> *"Variant identified. Offence: building systems that justify their own answers. Status: still at large."*
 
-```ts
-class Raahuldatta extends Trickster {
-  readonly title    = "CS Undergrad → Backend, Cloud & GenAI Engineer";
-  readonly realm    = "Hyderabad, India";
-  readonly tongues  = ["Java", "TypeScript", "Python"];
-  readonly domains  = ["Backend", "Cloud & DevOps", "GenAI · RAG · Agents", "Full-Stack"];
-  readonly creed    = "Systems that don't just answer — they justify.";
-  currently         = "Hardening ClaimCheck · studying agent memory with Hindsight";
-  trustworthy       = "Only when the tests, logs and citations agree";
-  conjure(answer: Output) { return answer.isGrounded() ? ship(answer) : "Hallucination denied."; }
-}
+```text
+╔═ BUREAU OF TEMPORAL RECORDS ═════ DEPT. OF VARIANT AFFAIRS ═══
+║
+║  CASE FILE ........ RD-0612-Δ                 CLEARANCE: PUBLIC
+║  VARIANT .......... raahuldatta
+║  DESIGNATION ...... CS Undergrad → Backend, Cloud & GenAI Engineer
+║  LAST SEEN ........ Hyderabad, India
+║  KNOWN TONGUES .... Java · TypeScript · Python
+║                     (also JavaScript · C++ · PHP when the scheme demands)
+║  DOMAINS .......... Backend · Cloud & DevOps · GenAI · RAG · Agents
+║  CREED ............ "Systems that don't just answer — they justify."
+║  THREAT LEVEL ..... ██████████░░  NEXUS-CAPABLE
+║  STATUS ........... ACTIVE · NOT PRUNED
+║
+╚═ STAMPED: REVIEWED ═══════════════════════ FORM TV-1218 · REV. 4 ═══
 ```
 
-- 🗡️ **Tongues of sorcery:** Java, TypeScript and Python first; JavaScript, C++ and PHP when the scheme demands it
-- 🌀 **Specialty:** backends, cloud and GenAI systems whose outputs can be traced, validated and justified: RAG pipelines, agentic workflows, AI guardrails and human-in-the-loop design
-- 🔭 **Currently scheming:** hardening [**ClaimCheck**](https://github.com/raahuldatta/ClaimCheck), a test-first ticket booking system where *the database decides who gets the seat* (React 19 · Express 5 · Prisma · Stripe)
-- 🧠 **Currently studying:** agent memory that learns, via my fork of [**Hindsight**](https://github.com/raahuldatta/hindsight)
-- 🔥 **Favourite trick:** AI that may investigate but never act alone. [**Ember**](https://github.com/raahuldatta/Ember) drafts root causes with Gemini and waits for a human to click *Approve*; [**Lumora**](https://github.com/raahuldatta/Lumora) trades on Gemini's read of market sentiment, with a mock portfolio, because even tricksters don't gamble real gold
-- 💬 **Ask me about:** RAG and agentic AI, race-safe backends, FastAPI and Express APIs, cloud and DevOps
-- ⚡ **Fun fact:** my code has a variant in every branch, and every variant has tests.
+### 📋 LOGGED NEXUS EVENTS
+
+| Event | Branch created | Status |
+|:--|:--|:--|
+| [**ClaimCheck**](https://github.com/raahuldatta/ClaimCheck) | A test-first ticket booking system where *the database decides who gets the seat*: race-safe seats, Stripe payments, automatic refunds | 🟠 **ONGOING**: being hardened |
+| [**Hindsight**](https://github.com/raahuldatta/hindsight) (fork) | Subject is studying agent memory that learns | 🟠 **UNDER STUDY** |
+| [**Ember**](https://github.com/raahuldatta/Ember) | An AI that drafts incident root causes with Gemini, then waits for a human to click *Approve* | 🟢 **CONTAINED**: human approval gate |
+| [**Lumora**](https://github.com/raahuldatta/Lumora) | Gemini reads market sentiment and trades on it | 🟢 **CONTAINED**: mock portfolio, no real gold |
+
+### 🗂️ ANALYST NOTES
+
+- 🌀 **Pattern of behaviour:** backends, cloud and GenAI systems whose outputs can be traced, validated and justified: RAG pipelines, agentic workflows, AI guardrails, human-in-the-loop design
+- 💬 **Subject will talk about:** RAG and agentic AI, race-safe backends, FastAPI and Express APIs, cloud and DevOps
+- ⏳ **Anomaly:** subject's code has a variant in every branch, and every variant has tests
+- 🔖 **Recommendation:** do not prune. Monitor closely. Consider recruiting.
 
 ---
 
