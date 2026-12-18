@@ -188,30 +188,61 @@
 
 ---
 
-## 🎭 THE TRICKSTER'S CODE
+## 🎭 THE TRICKSTER'S CODE · MULTIVERSE EDITION
 
-| # | Rule | What Actually Happens |
-|:-:|:-----|:----------------------|
-| I | Always trust the trickster | The tests pass. Suspiciously. |
-| II | Never reveal the full plan | It's called "agile". |
-| III | Every bug is a feature in disguise | Closed as *working as intended* |
-| IV | Branch freely; the timeline can take it | 47 open branches named `final-v2-real` |
-| V | Fall gracefully | `try { everything } catch { charm }` |
+> *"Every universe has rules. Mine just has better error handling."*
+
+| # | Protocol | In this corner of the multiverse |
+|:-:|:--|:--|
+| I | **Never trust a snap** | One `git reset --hard` and half your work turns to dust. Commit first, snap later. |
+| II | **Every branch is a variant** | Prune merged branches before they start a multiversal war. |
+| III | **Bugs are nexus events** | Catch them in tests before they branch the timeline in production. |
+| IV | **Only the worthy may lift `main`** | Protected branch. Reviews required. No exceptions, not even for gods. |
+| V | **Collect all six stones before release** | One snap of `npm run release` only works with the full set (below). |
+| VI | **Always stay for the post-credits scene** | The best features hide after the changelog. |
+
+<p align="center">
+  <b>💎 THE SIX RELEASE STONES</b><br/><br/>
+  <img src="https://img.shields.io/badge/Tests-Passing-1f4fbf?style=for-the-badge&labelColor=0a0f0a" />
+  <img src="https://img.shields.io/badge/Types-Strict-c0392b?style=for-the-badge&labelColor=0a0f0a" />
+  <img src="https://img.shields.io/badge/Lint-Clean-e0b520?style=for-the-badge&labelColor=0a0f0a" />
+  <img src="https://img.shields.io/badge/Build-Green-7d3cb5?style=for-the-badge&labelColor=0a0f0a" />
+  <img src="https://img.shields.io/badge/Docs-Written-2e9e4f?style=for-the-badge&labelColor=0a0f0a" />
+  <img src="https://img.shields.io/badge/Review-Approved-e2761b?style=for-the-badge&labelColor=0a0f0a" />
+</p>
 
 ---
 
-## 🐍 SUMMON THE TRICKSTER
+## 🌈 OPEN THE BIFROST
+
+> *"Every realm is one bridge away. Choose your portal, mortal."*
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/raahul-datta" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Strike%20a%20Bargain-0a0f0a?style=for-the-badge&logo=linkedin&logoColor=d4af37&labelColor=1f6b3a" /></a>
-  <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Gmail-Send%20a%20Raven-0a0f0a?style=for-the-badge&logo=gmail&logoColor=d4af37&labelColor=1f6b3a" /></a>
-  <a href="https://github.com/raahuldatta?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Explore%20the%20Illusions-0a0f0a?style=for-the-badge&logo=github&logoColor=d4af37&labelColor=1f6b3a" /></a>
+  <a href="https://www.linkedin.com/in/raahul-datta" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Assemble%20With%20Me-0a0f0a?style=for-the-badge&logo=linkedin&logoColor=d4af37&labelColor=1f6b3a" /></a>
+  <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Gmail-Send%20a%20Distress%20Signal-0a0f0a?style=for-the-badge&logo=gmail&logoColor=d4af37&labelColor=1f6b3a" /></a>
+  <a href="https://github.com/raahuldatta?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Explore%20the%20Multiverse-0a0f0a?style=for-the-badge&logo=github&logoColor=d4af37&labelColor=1f6b3a" /></a>
 </p>
 
 <p align="center">
-  <i>"Star a repository, mortal. Or don't. I've already seen the variant where you did."</i>
+  <i>"Star a repository, mortal. In every variant where you did, the build never broke."</i>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:d4af37,25:1f6b3a,65:0e3b1f,100:0a0f0a&height=120&section=footer&text=MISCHIEF%20MANAGED&fontColor=e8d27a&fontSize=26&fontAlignY=72" width="100%" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:d4af37,25:1f6b3a,65:0e3b1f,100:0a0f0a&height=120&section=footer&text=TO%20BE%20CONTINUED...&fontColor=e8d27a&fontSize=26&fontAlignY=72" width="100%" alt="Footer: To be continued" />
 </p>
+
+<details>
+<summary align="center"><b>🎬 Stay for the post-credits scene</b></summary>
+<br/>
+
+> *A dark server room. Fans hum. A single terminal blinks awake.*
+>
+> ```bash
+> $ git log --oneline -1
+> a1b2c3d  feat: something the multiverse isn't ready for
+> ```
+>
+> *The cursor pauses. Somewhere, a CI pipeline turns green.*
+
+<p align="center"><b>RAAHULDATTA WILL RETURN</b><br/><sub>in the next commit</sub></p>
+</details>
