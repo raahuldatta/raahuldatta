@@ -140,15 +140,19 @@
 
 ---
 
-## 🐍 SCHEMES IN MOTION
+## 🧵 THE THREAD ENGINE
 
-> *My finest illusions, each one starred, naturally. Who else would star them first?*
+> *"Seven threads, spun by one hand. Pull any of them and the timeline changes."*
 
-| Scheme | The trick | Spells used |
+<p align="center">
+  <img src="assets/loom/thread-engine.svg" width="100%" alt="The Thread Engine: seven project threads (ClaimCheck, Ember, Lumora, Watchify, WotNot, DNA Sequencing, portfolio) woven across a loom, with pulses of light running along each one" />
+</p>
+
+| 🧵 Thread | What it weaves into the timeline | Spun from |
 |:--|:--|:--|
-| [**ClaimCheck**](https://github.com/raahuldatta/ClaimCheck) | Full-stack event ticket booking system. | `React · Express · Prisma · TypeScript` |
-| [**Ember**](https://github.com/raahuldatta/Ember) | First-pass investigation workspace for on-call engineers. Gathers incidents, drafts evidence-backed root-cause hypotheses, and never runs a production change without a human's approval. | `TypeScript` |
-| [**Lumora**](https://github.com/raahuldatta/Lumora) | Lumora.ai, an autonomous trading application powered by Gemini AI. | `TypeScript · Gemini AI` |
+| [**ClaimCheck**](https://github.com/raahuldatta/ClaimCheck) | Test-first event ticket booking: 3D seat maps, Stripe Checkout and race-safe seat counts. *The database decides who gets the seat.* | `React · Express · Prisma · TypeScript` |
+| [**Ember**](https://github.com/raahuldatta/Ember) | First-pass investigation workspace for on-call engineers: gathers incidents, drafts evidence-backed root-cause hypotheses with Gemini, and never runs a production change without a human's approval. | `React · Express · Postgres · Gemini` |
+| [**Lumora**](https://github.com/raahuldatta/Lumora) | Autonomous sentiment trader: Gemini reads live market news from Finnhub and trades a mock portfolio. | `React · Express · SQLite · Gemini` |
 | [**Watchify**](https://github.com/raahuldatta/Watchify) | AI-powered movie recommendation platform. | `Next.js · React · TypeScript · TMDb/IMDb APIs` |
 | [**WotNot_whatsApp**](https://github.com/raahuldatta/WotNot_whatsApp) | WhatsApp Business API platform: messaging, contact management, broadcast campaigns and WooCommerce sync. | `FastAPI · Vue.js · Clerk` |
 | [**DNA Sequencing (ML & DL)**](https://github.com/raahuldatta/DNA-Sequencing-using-Machine-Learning-and-Deep-Learning-Algorithms) | DNA sequence classification across human, chimpanzee and dog genomes with ML and deep-learning models. | `Python · ML · Deep Learning` |
