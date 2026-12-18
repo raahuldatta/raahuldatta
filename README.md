@@ -61,78 +61,80 @@
 
 ---
 
-## 🔮 THE SCEPTER'S ARSENAL
+## 🗂️ AUTHORIZED INSTRUMENTS
+
+> *"Every instrument below has been inspected, catalogued and stamped for use on the timeline. Unauthorized tools will be confiscated."*
 
 <details open>
-<summary><b>📜 Languages of Sorcery</b></summary>
+<summary><b>📜 Department of Languages</b></summary>
 <br/>
 <p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-0a0f0a?style=for-the-badge&logo=javascript&logoColor=d4af37" />
-  <img src="https://img.shields.io/badge/TypeScript-0a0f0a?style=for-the-badge&logo=typescript&logoColor=d4af37" />
-  <img src="https://img.shields.io/badge/Python-0a0f0a?style=for-the-badge&logo=python&logoColor=d4af37" />
-  <img src="https://img.shields.io/badge/Java-0a0f0a?style=for-the-badge&logo=openjdk&logoColor=d4af37" />
-  <img src="https://img.shields.io/badge/C++-0a0f0a?style=for-the-badge&logo=cplusplus&logoColor=d4af37" />
-  <img src="https://img.shields.io/badge/PHP-0a0f0a?style=for-the-badge&logo=php&logoColor=d4af37" />
+  <img src="assets/arsenal/javascript.svg" width="180" alt="JavaScript" />
+  <img src="assets/arsenal/typescript.svg" width="180" alt="TypeScript" />
+  <img src="assets/arsenal/python.svg" width="180" alt="Python" />
+  <img src="assets/arsenal/java.svg" width="180" alt="Java" />
+  <img src="assets/arsenal/cpp.svg" width="180" alt="C++" />
+  <img src="assets/arsenal/php.svg" width="180" alt="PHP" />
 </p>
 </details>
 
 <details open>
-<summary><b>✨ Illusions — Frontend</b></summary>
+<summary><b>🖥️ Division of Interfaces · Frontend</b></summary>
 <br/>
 <p align="center">
-  <img src="https://img.shields.io/badge/React-1f6b3a?style=for-the-badge&logo=react&logoColor=d4af37" />
-  <img src="https://img.shields.io/badge/Next.js-1f6b3a?style=for-the-badge&logo=nextdotjs&logoColor=d4af37" />
-  <img src="https://img.shields.io/badge/HTML5-1f6b3a?style=for-the-badge&logo=html5&logoColor=d4af37" />
-  <img src="https://img.shields.io/badge/CSS3-1f6b3a?style=for-the-badge&logo=css&logoColor=d4af37" />
-  <img src="https://img.shields.io/badge/Tailwind-1f6b3a?style=for-the-badge&logo=tailwindcss&logoColor=d4af37" />
-  <img src="https://img.shields.io/badge/Bootstrap-1f6b3a?style=for-the-badge&logo=bootstrap&logoColor=d4af37" />
+  <img src="assets/arsenal/react.svg" width="180" alt="React" />
+  <img src="assets/arsenal/next-js.svg" width="180" alt="Next.js" />
+  <img src="assets/arsenal/html5.svg" width="180" alt="HTML5" />
+  <img src="assets/arsenal/css3.svg" width="180" alt="CSS3" />
+  <img src="assets/arsenal/tailwind-css.svg" width="180" alt="Tailwind CSS" />
+  <img src="assets/arsenal/bootstrap.svg" width="180" alt="Bootstrap" />
 </p>
 </details>
 
 <details open>
-<summary><b>🌑 Shadows — Backend</b></summary>
+<summary><b>⚙️ Bureau of Services · Backend</b></summary>
 <br/>
 <p align="center">
-  <img src="https://img.shields.io/badge/Node.js-0a0f0a?style=for-the-badge&logo=nodedotjs&logoColor=d4af37" />
-  <img src="https://img.shields.io/badge/Express-0a0f0a?style=for-the-badge&logo=express&logoColor=d4af37" />
+  <img src="assets/arsenal/node-js.svg" width="180" alt="Node.js" />
+  <img src="assets/arsenal/express.svg" width="180" alt="Express" />
 </p>
 </details>
 
 <details open>
-<summary><b>🗝️ Hidden Vaults — Databases</b></summary>
+<summary><b>🗄️ Records Vault · Databases</b></summary>
 <br/>
 <p align="center">
-  <img src="https://img.shields.io/badge/MySQL-1f6b3a?style=for-the-badge&logo=mysql&logoColor=d4af37" />
-  <img src="https://img.shields.io/badge/PostgreSQL-1f6b3a?style=for-the-badge&logo=postgresql&logoColor=d4af37" />
-  <img src="https://img.shields.io/badge/MongoDB-1f6b3a?style=for-the-badge&logo=mongodb&logoColor=d4af37" />
-  <img src="https://img.shields.io/badge/Redis-1f6b3a?style=for-the-badge&logo=redis&logoColor=d4af37" />
-  <img src="https://img.shields.io/badge/SQLite-1f6b3a?style=for-the-badge&logo=sqlite&logoColor=d4af37" />
+  <img src="assets/arsenal/mysql.svg" width="180" alt="MySQL" />
+  <img src="assets/arsenal/postgresql.svg" width="180" alt="PostgreSQL" />
+  <img src="assets/arsenal/mongodb.svg" width="180" alt="MongoDB" />
+  <img src="assets/arsenal/redis.svg" width="180" alt="Redis" />
+  <img src="assets/arsenal/sqlite.svg" width="180" alt="SQLite" />
 </p>
 </details>
 
 <details open>
-<summary><b>🌌 Branches of the Multiverse — DevOps & Cloud</b></summary>
+<summary><b>🌐 Timeline Operations · DevOps & Cloud</b></summary>
 <br/>
 <p align="center">
-  <img src="https://img.shields.io/badge/Docker-0a0f0a?style=for-the-badge&logo=docker&logoColor=d4af37" />
-  <img src="https://img.shields.io/badge/Kubernetes-0a0f0a?style=for-the-badge&logo=kubernetes&logoColor=d4af37" />
-  <img src="https://img.shields.io/badge/AWS-0a0f0a?style=for-the-badge&logo=amazonwebservices&logoColor=d4af37" />
-  <img src="https://img.shields.io/badge/Google%20Cloud-0a0f0a?style=for-the-badge&logo=googlecloud&logoColor=d4af37" />
-  <img src="https://img.shields.io/badge/Azure-0a0f0a?style=for-the-badge&logo=microsoftazure&logoColor=d4af37" />
-  <img src="https://img.shields.io/badge/Jenkins-0a0f0a?style=for-the-badge&logo=jenkins&logoColor=d4af37" />
+  <img src="assets/arsenal/docker.svg" width="180" alt="Docker" />
+  <img src="assets/arsenal/kubernetes.svg" width="180" alt="Kubernetes" />
+  <img src="assets/arsenal/aws.svg" width="180" alt="AWS" />
+  <img src="assets/arsenal/google-cloud.svg" width="180" alt="Google Cloud" />
+  <img src="assets/arsenal/azure.svg" width="180" alt="Azure" />
+  <img src="assets/arsenal/jenkins.svg" width="180" alt="Jenkins" />
 </p>
 </details>
 
 <details open>
-<summary><b>🪄 Tricks of the Trade — Tools</b></summary>
+<summary><b>🧰 Field Equipment · Tools</b></summary>
 <br/>
 <p align="center">
-  <img src="https://img.shields.io/badge/Git-1f6b3a?style=for-the-badge&logo=git&logoColor=d4af37" />
-  <img src="https://img.shields.io/badge/VS%20Code-1f6b3a?style=for-the-badge&logo=vscodium&logoColor=d4af37" />
-  <img src="https://img.shields.io/badge/Figma-1f6b3a?style=for-the-badge&logo=figma&logoColor=d4af37" />
-  <img src="https://img.shields.io/badge/Postman-1f6b3a?style=for-the-badge&logo=postman&logoColor=d4af37" />
-  <img src="https://img.shields.io/badge/Webpack-1f6b3a?style=for-the-badge&logo=webpack&logoColor=d4af37" />
-  <img src="https://img.shields.io/badge/Vite-1f6b3a?style=for-the-badge&logo=vite&logoColor=d4af37" />
+  <img src="assets/arsenal/git.svg" width="180" alt="Git" />
+  <img src="assets/arsenal/vs-code.svg" width="180" alt="VS Code" />
+  <img src="assets/arsenal/figma.svg" width="180" alt="Figma" />
+  <img src="assets/arsenal/postman.svg" width="180" alt="Postman" />
+  <img src="assets/arsenal/webpack.svg" width="180" alt="Webpack" />
+  <img src="assets/arsenal/vite.svg" width="180" alt="Vite" />
 </p>
 </details>
 
