@@ -166,17 +166,19 @@
 ## 📊 THE LEDGER OF MISCHIEF
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=raahuldatta&show_icons=true&include_all_commits=true&count_private=true&bg_color=0a0f0a&title_color=d4af37&icon_color=3fa564&text_color=d8e6d0&border_color=1f6b3a&custom_title=Schemes%20Executed" height="165" alt="Stats" />
-  <img src="https://streak-stats.demolab.com/?user=raahuldatta&background=0a0f0a&border=1f6b3a&stroke=1f6b3a&ring=d4af37&fire=3fa564&currStreakNum=d8e6d0&sideNums=d8e6d0&currStreakLabel=d4af37&sideLabels=d4af37&dates=7d8f7a&cache_seconds=86400" height="165" alt="Streak" />
+  <img src="https://raw.githubusercontent.com/raahuldatta/raahuldatta/output/ledger-stats.svg" width="49%" alt="Schemes Executed: GitHub stats" />
+  <img src="https://raw.githubusercontent.com/raahuldatta/raahuldatta/output/ledger-streak.svg" width="49%" alt="Unbroken Oaths: contribution streaks" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=raahuldatta&layout=compact&langs_count=8&bg_color=0a0f0a&title_color=d4af37&text_color=d8e6d0&border_color=1f6b3a&custom_title=Silver%20Tongues" height="165" alt="Top Languages" />
+  <img src="https://raw.githubusercontent.com/raahuldatta/raahuldatta/output/ledger-langs.svg" width="49%" alt="Silver Tongues: top languages" />
 </p>
 
 ### 👑 Stolen Crowns
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=raahuldatta&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=7" alt="Trophies" />
+  <img src="https://raw.githubusercontent.com/raahuldatta/raahuldatta/output/ledger-crowns.svg" width="100%" alt="Stolen Crowns: ranks earned for commits, stars, repositories, pull requests, followers and streaks" />
+  <br/>
+  <sub><i>Every ledger entry is redrawn daily from my GitHub activity.</i></sub>
 </p>
 
 ### 🌀 The Sacred Timeline
