@@ -24,23 +24,28 @@
 
 ## 🐍 WHO STANDS BEFORE YOU
 
-> *"You came here looking for a developer. How charming. You found a **trickster** with a terminal."*
+> *"You came here looking for a developer. How charming. You found a CS undergrad shapeshifting into a backend, cloud & GenAI engineer, armed with a terminal and a few tricks."*
 
 ```ts
 class Raahuldatta extends Trickster {
-  readonly title    = "Prince of the Pull Request";
-  readonly realms   = ["Frontend", "Backend", "Databases", "DevOps & Cloud"];
-  currently         = "✏️ Weaving a new illusion — replace with your current work";
-  trustworthy       = Math.random() > 0.5; // results may vary
-  shapeshift(stack: string) { return `Now fluent in ${stack}. Naturally.`; }
+  readonly title    = "CS Undergrad → Backend, Cloud & GenAI Engineer";
+  readonly realm    = "Hyderabad, India";
+  readonly tongues  = ["Java", "TypeScript", "Python"];
+  readonly domains  = ["Backend", "Cloud & DevOps", "GenAI · RAG · Agents", "Full-Stack"];
+  readonly creed    = "Systems that don't just answer — they justify.";
+  currently         = "Hardening ClaimCheck · studying agent memory with Hindsight";
+  trustworthy       = "Only when the tests, logs and citations agree";
+  conjure(answer: Output) { return answer.isGrounded() ? ship(answer) : "Hallucination denied."; }
 }
 ```
 
-- 🗡️ **Tongues of sorcery:** JavaScript, TypeScript, Python, Java, C++ and PHP
-- 🌀 **Specialty:** full-stack illusions so convincing they actually work
-- 🔭 **Currently scheming:** *✏️ your current project*
-- 💬 **Ask me about:** *✏️ what you want people to ask you about*
-- ⚡ **Fun fact:** my code has a variant in every branch.
+- 🗡️ **Tongues of sorcery:** Java, TypeScript and Python first; JavaScript, C++ and PHP when the scheme demands it
+- 🌀 **Specialty:** backends, cloud and GenAI systems whose outputs can be traced, validated and justified: RAG pipelines, agentic workflows, AI guardrails and human-in-the-loop design
+- 🔭 **Currently scheming:** hardening [**ClaimCheck**](https://github.com/raahuldatta/ClaimCheck), a test-first ticket booking system where *the database decides who gets the seat* (React 19 · Express 5 · Prisma · Stripe)
+- 🧠 **Currently studying:** agent memory that learns, via my fork of [**Hindsight**](https://github.com/raahuldatta/hindsight)
+- 🔥 **Favourite trick:** AI that may investigate but never act alone. [**Ember**](https://github.com/raahuldatta/Ember) drafts root causes with Gemini and waits for a human to click *Approve*; [**Lumora**](https://github.com/raahuldatta/Lumora) trades on Gemini's read of market sentiment, with a mock portfolio, because even tricksters don't gamble real gold
+- 💬 **Ask me about:** RAG and agentic AI, race-safe backends, FastAPI and Express APIs, cloud and DevOps
+- ⚡ **Fun fact:** my code has a variant in every branch, and every variant has tests.
 
 ---
 
