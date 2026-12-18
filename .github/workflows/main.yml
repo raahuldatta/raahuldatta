@@ -29,7 +29,9 @@ jobs:
             dist/sacred-timeline.svg?color_snake=#3fa564&color_dots=#1c1408,#5a3a12,#9a5d16,#d9822b,#f2b33d&color_dot_border=#3a2a14
 
       - name: Forge the Ledger of Mischief cards
-        run: node .github/scripts/ledger.mjs
+        run: |
+          sudo chown -R "$(id -u):$(id -g)" dist
+          node .github/scripts/ledger.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           LOGIN: raahuldatta
