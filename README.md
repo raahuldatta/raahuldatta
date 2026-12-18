@@ -188,61 +188,62 @@
 
 ---
 
-## 🎭 THE TRICKSTER'S CODE · MULTIVERSE EDITION
+## ᚱ THE RUNESTONE LAWS
 
-> *"Every universe has rules. Mine just has better error handling."*
-
-| # | Protocol | In this corner of the multiverse |
-|:-:|:--|:--|
-| I | **Never trust a snap** | One `git reset --hard` and half your work turns to dust. Commit first, snap later. |
-| II | **Every branch is a variant** | Prune merged branches before they start a multiversal war. |
-| III | **Bugs are nexus events** | Catch them in tests before they branch the timeline in production. |
-| IV | **Only the worthy may lift `main`** | Protected branch. Reviews required. No exceptions, not even for gods. |
-| V | **Collect all six stones before release** | One snap of `npm run release` only works with the full set (below). |
-| VI | **Always stay for the post-credits scene** | The best features hide after the changelog. |
+> *"Six laws, carved in stone. Break one and the realms will know."*
 
 <p align="center">
-  <b>💎 THE SIX RELEASE STONES</b><br/><br/>
-  <img src="https://img.shields.io/badge/Tests-Passing-1f4fbf?style=for-the-badge&labelColor=0a0f0a" />
-  <img src="https://img.shields.io/badge/Types-Strict-c0392b?style=for-the-badge&labelColor=0a0f0a" />
-  <img src="https://img.shields.io/badge/Lint-Clean-e0b520?style=for-the-badge&labelColor=0a0f0a" />
-  <img src="https://img.shields.io/badge/Build-Green-7d3cb5?style=for-the-badge&labelColor=0a0f0a" />
-  <img src="https://img.shields.io/badge/Docs-Written-2e9e4f?style=for-the-badge&labelColor=0a0f0a" />
-  <img src="https://img.shields.io/badge/Review-Approved-e2761b?style=for-the-badge&labelColor=0a0f0a" />
+  <img src="assets/asgard/runestone-laws.svg" width="100%" alt="The Runestone Laws, six carved runestones: I. The worthy lift main. II. Every raid has a retreat. III. Guard the gates. IV. Speak wisdom. V. Sail under a green sun. VI. Honour the ancestors." />
 </p>
+
+<details>
+<summary><b>📜 Read the runes</b></summary>
+<br/>
+
+| Rune | Law | What it means here |
+|:-:|:--|:--|
+| ᛏ Tiwaz | **The worthy lift `main`** | It's a protected branch. Even gods need a review. |
+| ᚱ Raidho | **Every raid has a retreat** | Ship nothing without a rollback plan. |
+| ᛉ Algiz | **Guard the gates** | Secrets never sail in a commit. |
+| ᚨ Ansuz | **Speak wisdom** | Write the docs before the deploy. |
+| ᛊ Sowilo | **Sail under a green sun** | Release only when every check shines green. |
+| ᛟ Othala | **Honour the ancestors** | Read `git blame` before you rewrite it. |
+</details>
 
 ---
 
 ## 🌈 OPEN THE BIFROST
 
-> *"Every realm is one bridge away. Choose your portal, mortal."*
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/raahul-datta" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Assemble%20With%20Me-0a0f0a?style=for-the-badge&logo=linkedin&logoColor=d4af37&labelColor=1f6b3a" /></a>
-  <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Gmail-Send%20a%20Distress%20Signal-0a0f0a?style=for-the-badge&logo=gmail&logoColor=d4af37&labelColor=1f6b3a" /></a>
-  <a href="https://github.com/raahuldatta?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Explore%20the%20Multiverse-0a0f0a?style=for-the-badge&logo=github&logoColor=d4af37&labelColor=1f6b3a" /></a>
+  <img src="assets/asgard/bifrost.svg" width="100%" alt="The Bifrost: a rainbow bridge arching from Midgard to a Norse hall in Asgard" />
 </p>
 
 <p align="center">
-  <i>"Star a repository, mortal. In every variant where you did, the build never broke."</i>
+  <a href="https://www.linkedin.com/in/raahul-datta" target="_blank"><img src="assets/asgard/gate-midgard.svg" width="300" alt="Midgard gate: join my shield-wall on LinkedIn" /></a>
+  <a href="mailto:you@example.com"><img src="assets/asgard/gate-raven.svg" width="300" alt="Raven Post gate: send word by email" /></a>
+  <a href="https://github.com/raahuldatta?tab=repositories"><img src="assets/asgard/gate-realms.svg" width="300" alt="Nine Realms gate: explore my code on GitHub" /></a>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:d4af37,25:1f6b3a,65:0e3b1f,100:0a0f0a&height=120&section=footer&text=TO%20BE%20CONTINUED...&fontColor=e8d27a&fontSize=26&fontAlignY=72" width="100%" alt="Footer: To be continued" />
+  <i>"Star a repository, traveller, and the skalds will sing of you in the mead hall."</i>
+</p>
+
+<p align="center">
+  <img src="assets/asgard/longship.svg" width="100%" alt="A Norse longship sails toward the moonlit horizon: the saga continues" />
 </p>
 
 <details>
 <summary align="center"><b>🎬 Stay for the post-credits scene</b></summary>
 <br/>
 
-> *A dark server room. Fans hum. A single terminal blinks awake.*
+> *The great hall is dark. The fire burns low. A raven lands on the throne's armrest and drops a scroll onto the keyboard.*
 >
 > ```bash
 > $ git log --oneline -1
-> a1b2c3d  feat: something the multiverse isn't ready for
+> a1b2c3d  feat: something the Nine Realms aren't ready for
 > ```
 >
-> *The cursor pauses. Somewhere, a CI pipeline turns green.*
+> *Far below, the Bifrost flickers to life.*
 
-<p align="center"><b>RAAHULDATTA WILL RETURN</b><br/><sub>in the next commit</sub></p>
+<p align="center"><b>RAAHULDATTA WILL RETURN</b><br/><sub>in the next saga</sub></p>
 </details>
