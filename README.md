@@ -73,8 +73,6 @@
   <img src="assets/arsenal/typescript.svg" width="180" alt="TypeScript" />
   <img src="assets/arsenal/python.svg" width="180" alt="Python" />
   <img src="assets/arsenal/java.svg" width="180" alt="Java" />
-  <img src="assets/arsenal/cpp.svg" width="180" alt="C++" />
-  <img src="assets/arsenal/php.svg" width="180" alt="PHP" />
 </p>
 </details>
 
@@ -87,7 +85,6 @@
   <img src="assets/arsenal/html5.svg" width="180" alt="HTML5" />
   <img src="assets/arsenal/css3.svg" width="180" alt="CSS3" />
   <img src="assets/arsenal/tailwind-css.svg" width="180" alt="Tailwind CSS" />
-  <img src="assets/arsenal/bootstrap.svg" width="180" alt="Bootstrap" />
 </p>
 </details>
 
@@ -96,7 +93,6 @@
 <br/>
 <p align="center">
   <img src="assets/arsenal/node-js.svg" width="180" alt="Node.js" />
-  <img src="assets/arsenal/express.svg" width="180" alt="Express" />
 </p>
 </details>
 
@@ -107,7 +103,6 @@
   <img src="assets/arsenal/mysql.svg" width="180" alt="MySQL" />
   <img src="assets/arsenal/postgresql.svg" width="180" alt="PostgreSQL" />
   <img src="assets/arsenal/mongodb.svg" width="180" alt="MongoDB" />
-  <img src="assets/arsenal/redis.svg" width="180" alt="Redis" />
   <img src="assets/arsenal/sqlite.svg" width="180" alt="SQLite" />
 </p>
 </details>
@@ -121,7 +116,6 @@
   <img src="assets/arsenal/aws.svg" width="180" alt="AWS" />
   <img src="assets/arsenal/google-cloud.svg" width="180" alt="Google Cloud" />
   <img src="assets/arsenal/azure.svg" width="180" alt="Azure" />
-  <img src="assets/arsenal/jenkins.svg" width="180" alt="Jenkins" />
 </p>
 </details>
 
@@ -131,7 +125,6 @@
 <p align="center">
   <img src="assets/arsenal/git.svg" width="180" alt="Git" />
   <img src="assets/arsenal/vs-code.svg" width="180" alt="VS Code" />
-  <img src="assets/arsenal/figma.svg" width="180" alt="Figma" />
   <img src="assets/arsenal/postman.svg" width="180" alt="Postman" />
   <img src="assets/arsenal/webpack.svg" width="180" alt="Webpack" />
   <img src="assets/arsenal/vite.svg" width="180" alt="Vite" />
