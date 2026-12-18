@@ -181,7 +181,9 @@
 
 ### 🌀 The Sacred Timeline
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=raahuldatta&bg_color=0a0f0a&color=d8e6d0&line=3fa564&point=d4af37&area=true&area_color=1f6b3a&hide_border=true&custom_title=Branches%20of%20the%20Sacred%20Timeline" width="100%" alt="Activity Graph" />
+  <img src="https://raw.githubusercontent.com/raahuldatta/raahuldatta/output/sacred-timeline.svg" width="100%" alt="The Sacred Timeline: a green serpent slithers across a year of contributions, devouring every commit" />
+  <br/>
+  <sub><i>A serpent patrols the Sacred Timeline, devouring every commit. Redrawn daily from my contributions.</i></sub>
 </p>
 
 ---

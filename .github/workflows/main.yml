@@ -23,6 +23,7 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/sacred-timeline.svg?color_snake=#3fa564&color_dots=#1c1408,#5a3a12,#9a5d16,#d9822b,#f2b33d&color_dot_border=#3a2a14
 
       - name: Push the generated files to the "output" branch
         uses: crazy-max/ghaction-github-pages@v4
