@@ -1,166 +1,193 @@
-<!-- ═══════════════════════  THE IRON THRONE OF RAAHULDATTA  ═══════════════════════ -->
+<!-- ═══════════════════════  THE MISCHIEF REALM OF RAAHULDATTA  ═══════════════════════ -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050805,45:0f2a17,100:1b4d2b&height=230&section=header&text=R%20A%20A%20H%20U%20L%20D%20A%20T%20T%20A&fontColor=c5a572&fontSize=52&fontAlignY=36&desc=Sovereign%20of%20Code%20%E2%80%A2%20Master%20of%20Machines&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Header" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0a0f0a,40:0e3b1f,75:1f6b3a,100:d4af37&height=240&section=header&text=RAAHULDATTA&fontColor=e8d27a&fontSize=62&fontAlignY=38&desc=God%20of%20Mischief%20%E2%80%A2%20Sorcerer%20of%20the%20Stack&descAlignY=60&descSize=18&animation=twinkling&stroke=d4af37&strokeWidth=1" width="100%" alt="Header" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=22&duration=3200&pause=900&color=4CAF50&center=true&vCenter=true&width=720&lines=Kneel+before+the+commit+history.;Raahuldatta+does+not+fix+bugs.+Bugs+surrender.;Science.+Sorcery.+Full-stack+engineering.;Every+deploy+is+a+decree.;The+code+is+mine.+The+future+is+mine." alt="Decrees" />
+  <img src="https://readme-typing-svg.demolab.com?font=Cinzel+Decorative&weight=700&size=22&duration=2800&pause=900&color=D4AF37&center=true&vCenter=true&width=760&lines=I+am+burdened+with+a+glorious+codebase.;That+bug%3F+An+illusion.+Probably.;It+works+on+my+machine.+Trust+me.;Every+variant+of+me+ships+to+production.;Mischief+managed.+Tests+passing." alt="Incantations" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Realm-Full--Stack-1b4d2b?style=for-the-badge&labelColor=0b0f0c&color=1b4d2b" />
-  <img src="https://img.shields.io/badge/Armor-Forged%20in%20TypeScript-1b4d2b?style=for-the-badge&labelColor=0b0f0c&color=1b4d2b" />
-  <img src="https://komarev.com/ghpvc/?username=raahuldatta&label=Subjects%20Who%20Have%20Knelt&color=1b4d2b&style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Title-God%20of%20Mischief-1f6b3a?style=for-the-badge&labelColor=0a0f0a&color=1f6b3a" />
+  <img src="https://img.shields.io/badge/Alignment-Chaotic%20Productive-1f6b3a?style=for-the-badge&labelColor=0a0f0a&color=1f6b3a" />
+  <img src="https://komarev.com/ghpvc/?username=raahuldatta&label=Mortals%20Deceived&color=d4af37&style=for-the-badge" />
 </p>
 
 ---
 
-## 🟩 THE ROYAL DECREE
+## 🐍 WHO STANDS BEFORE YOU
 
-> *"Lesser developers write code that works. **I** write code that **obeys**."*
+> *"You came here looking for a developer. How charming. You found a **trickster** with a terminal."*
 
-```js
-const sovereign = {
-  title:      "Raahuldatta, Monarch of the Stack",
-  domain:     ["Frontend", "Backend", "Databases", "DevOps & Cloud"],
-  currently:  "✏️ Forging something formidable — replace with your current work",
-  philosophy: "Victory through relentless iteration.",
-  weakness:   null, // Doom has none. (Also: merge conflicts at 3 AM.)
-};
+```ts
+class Raahuldatta extends Trickster {
+  readonly title    = "Prince of the Pull Request";
+  readonly realms   = ["Frontend", "Backend", "Databases", "DevOps & Cloud"];
+  currently         = "✏️ Weaving a new illusion — replace with your current work";
+  trustworthy       = Math.random() > 0.5; // results may vary
+  shapeshift(stack: string) { return `Now fluent in ${stack}. Naturally.`; }
+}
 ```
 
-- 🛡️ **Forged in:** JavaScript, TypeScript, Python, Java, C++ and PHP
-- ⚙️ **Domain:** full-stack systems, from the pixel to the pod
-- 🔭 **Currently conquering:** *✏️ your current project*
-- 📜 **Ask me about:** *✏️ what you want people to ask you about*
+- 🗡️ **Tongues of sorcery:** JavaScript, TypeScript, Python, Java, C++ and PHP
+- 🌀 **Specialty:** full-stack illusions so convincing they actually work
+- 🔭 **Currently scheming:** *✏️ your current project*
+- 💬 **Ask me about:** *✏️ what you want people to ask you about*
+- ⚡ **Fun fact:** my code has a variant in every branch.
 
 ---
 
-## ⚔️ THE ARMORY OF DOOM
+## 🔮 THE SCEPTER'S ARSENAL
 
 <details open>
-<summary><b>🗡️ Languages of Command</b></summary>
+<summary><b>📜 Languages of Sorcery</b></summary>
 <br/>
 <p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-0b0f0c?style=for-the-badge&logo=javascript&logoColor=c5a572" />
-  <img src="https://img.shields.io/badge/TypeScript-0b0f0c?style=for-the-badge&logo=typescript&logoColor=c5a572" />
-  <img src="https://img.shields.io/badge/Python-0b0f0c?style=for-the-badge&logo=python&logoColor=c5a572" />
-  <img src="https://img.shields.io/badge/Java-0b0f0c?style=for-the-badge&logo=openjdk&logoColor=c5a572" />
-  <img src="https://img.shields.io/badge/C++-0b0f0c?style=for-the-badge&logo=cplusplus&logoColor=c5a572" />
-  <img src="https://img.shields.io/badge/PHP-0b0f0c?style=for-the-badge&logo=php&logoColor=c5a572" />
+  <img src="https://img.shields.io/badge/JavaScript-0a0f0a?style=for-the-badge&logo=javascript&logoColor=d4af37" />
+  <img src="https://img.shields.io/badge/TypeScript-0a0f0a?style=for-the-badge&logo=typescript&logoColor=d4af37" />
+  <img src="https://img.shields.io/badge/Python-0a0f0a?style=for-the-badge&logo=python&logoColor=d4af37" />
+  <img src="https://img.shields.io/badge/Java-0a0f0a?style=for-the-badge&logo=openjdk&logoColor=d4af37" />
+  <img src="https://img.shields.io/badge/C++-0a0f0a?style=for-the-badge&logo=cplusplus&logoColor=d4af37" />
+  <img src="https://img.shields.io/badge/PHP-0a0f0a?style=for-the-badge&logo=php&logoColor=d4af37" />
 </p>
 </details>
 
 <details open>
-<summary><b>🏰 The Citadel — Frontend</b></summary>
+<summary><b>✨ Illusions — Frontend</b></summary>
 <br/>
 <p align="center">
-  <img src="https://img.shields.io/badge/React-1b4d2b?style=for-the-badge&logo=react&logoColor=c5a572" />
-  <img src="https://img.shields.io/badge/Next.js-1b4d2b?style=for-the-badge&logo=nextdotjs&logoColor=c5a572" />
-  <img src="https://img.shields.io/badge/HTML5-1b4d2b?style=for-the-badge&logo=html5&logoColor=c5a572" />
-  <img src="https://img.shields.io/badge/CSS3-1b4d2b?style=for-the-badge&logo=css&logoColor=c5a572" />
-  <img src="https://img.shields.io/badge/Tailwind-1b4d2b?style=for-the-badge&logo=tailwindcss&logoColor=c5a572" />
-  <img src="https://img.shields.io/badge/Bootstrap-1b4d2b?style=for-the-badge&logo=bootstrap&logoColor=c5a572" />
+  <img src="https://img.shields.io/badge/React-1f6b3a?style=for-the-badge&logo=react&logoColor=d4af37" />
+  <img src="https://img.shields.io/badge/Next.js-1f6b3a?style=for-the-badge&logo=nextdotjs&logoColor=d4af37" />
+  <img src="https://img.shields.io/badge/HTML5-1f6b3a?style=for-the-badge&logo=html5&logoColor=d4af37" />
+  <img src="https://img.shields.io/badge/CSS3-1f6b3a?style=for-the-badge&logo=css&logoColor=d4af37" />
+  <img src="https://img.shields.io/badge/Tailwind-1f6b3a?style=for-the-badge&logo=tailwindcss&logoColor=d4af37" />
+  <img src="https://img.shields.io/badge/Bootstrap-1f6b3a?style=for-the-badge&logo=bootstrap&logoColor=d4af37" />
 </p>
 </details>
 
 <details open>
-<summary><b>⚙️ The Forge — Backend</b></summary>
+<summary><b>🌑 Shadows — Backend</b></summary>
 <br/>
 <p align="center">
-  <img src="https://img.shields.io/badge/Node.js-0b0f0c?style=for-the-badge&logo=nodedotjs&logoColor=c5a572" />
-  <img src="https://img.shields.io/badge/Express-0b0f0c?style=for-the-badge&logo=express&logoColor=c5a572" />
+  <img src="https://img.shields.io/badge/Node.js-0a0f0a?style=for-the-badge&logo=nodedotjs&logoColor=d4af37" />
+  <img src="https://img.shields.io/badge/Express-0a0f0a?style=for-the-badge&logo=express&logoColor=d4af37" />
 </p>
 </details>
 
 <details open>
-<summary><b>📜 The Vaults — Databases</b></summary>
+<summary><b>🗝️ Hidden Vaults — Databases</b></summary>
 <br/>
 <p align="center">
-  <img src="https://img.shields.io/badge/MySQL-1b4d2b?style=for-the-badge&logo=mysql&logoColor=c5a572" />
-  <img src="https://img.shields.io/badge/PostgreSQL-1b4d2b?style=for-the-badge&logo=postgresql&logoColor=c5a572" />
-  <img src="https://img.shields.io/badge/MongoDB-1b4d2b?style=for-the-badge&logo=mongodb&logoColor=c5a572" />
-  <img src="https://img.shields.io/badge/Redis-1b4d2b?style=for-the-badge&logo=redis&logoColor=c5a572" />
-  <img src="https://img.shields.io/badge/SQLite-1b4d2b?style=for-the-badge&logo=sqlite&logoColor=c5a572" />
+  <img src="https://img.shields.io/badge/MySQL-1f6b3a?style=for-the-badge&logo=mysql&logoColor=d4af37" />
+  <img src="https://img.shields.io/badge/PostgreSQL-1f6b3a?style=for-the-badge&logo=postgresql&logoColor=d4af37" />
+  <img src="https://img.shields.io/badge/MongoDB-1f6b3a?style=for-the-badge&logo=mongodb&logoColor=d4af37" />
+  <img src="https://img.shields.io/badge/Redis-1f6b3a?style=for-the-badge&logo=redis&logoColor=d4af37" />
+  <img src="https://img.shields.io/badge/SQLite-1f6b3a?style=for-the-badge&logo=sqlite&logoColor=d4af37" />
 </p>
 </details>
 
 <details open>
-<summary><b>🌩️ The War Machine — DevOps & Cloud</b></summary>
+<summary><b>🌌 Branches of the Multiverse — DevOps & Cloud</b></summary>
 <br/>
 <p align="center">
-  <img src="https://img.shields.io/badge/Docker-0b0f0c?style=for-the-badge&logo=docker&logoColor=c5a572" />
-  <img src="https://img.shields.io/badge/Kubernetes-0b0f0c?style=for-the-badge&logo=kubernetes&logoColor=c5a572" />
-  <img src="https://img.shields.io/badge/AWS-0b0f0c?style=for-the-badge&logo=amazonwebservices&logoColor=c5a572" />
-  <img src="https://img.shields.io/badge/Google%20Cloud-0b0f0c?style=for-the-badge&logo=googlecloud&logoColor=c5a572" />
-  <img src="https://img.shields.io/badge/Azure-0b0f0c?style=for-the-badge&logo=microsoftazure&logoColor=c5a572" />
-  <img src="https://img.shields.io/badge/Jenkins-0b0f0c?style=for-the-badge&logo=jenkins&logoColor=c5a572" />
+  <img src="https://img.shields.io/badge/Docker-0a0f0a?style=for-the-badge&logo=docker&logoColor=d4af37" />
+  <img src="https://img.shields.io/badge/Kubernetes-0a0f0a?style=for-the-badge&logo=kubernetes&logoColor=d4af37" />
+  <img src="https://img.shields.io/badge/AWS-0a0f0a?style=for-the-badge&logo=amazonwebservices&logoColor=d4af37" />
+  <img src="https://img.shields.io/badge/Google%20Cloud-0a0f0a?style=for-the-badge&logo=googlecloud&logoColor=d4af37" />
+  <img src="https://img.shields.io/badge/Azure-0a0f0a?style=for-the-badge&logo=microsoftazure&logoColor=d4af37" />
+  <img src="https://img.shields.io/badge/Jenkins-0a0f0a?style=for-the-badge&logo=jenkins&logoColor=d4af37" />
 </p>
 </details>
 
 <details open>
-<summary><b>🔧 Instruments of the Laboratory — Tools</b></summary>
+<summary><b>🪄 Tricks of the Trade — Tools</b></summary>
 <br/>
 <p align="center">
-  <img src="https://img.shields.io/badge/Git-1b4d2b?style=for-the-badge&logo=git&logoColor=c5a572" />
-  <img src="https://img.shields.io/badge/VS%20Code-1b4d2b?style=for-the-badge&logo=vscodium&logoColor=c5a572" />
-  <img src="https://img.shields.io/badge/Figma-1b4d2b?style=for-the-badge&logo=figma&logoColor=c5a572" />
-  <img src="https://img.shields.io/badge/Postman-1b4d2b?style=for-the-badge&logo=postman&logoColor=c5a572" />
-  <img src="https://img.shields.io/badge/Webpack-1b4d2b?style=for-the-badge&logo=webpack&logoColor=c5a572" />
-  <img src="https://img.shields.io/badge/Vite-1b4d2b?style=for-the-badge&logo=vite&logoColor=c5a572" />
+  <img src="https://img.shields.io/badge/Git-1f6b3a?style=for-the-badge&logo=git&logoColor=d4af37" />
+  <img src="https://img.shields.io/badge/VS%20Code-1f6b3a?style=for-the-badge&logo=vscodium&logoColor=d4af37" />
+  <img src="https://img.shields.io/badge/Figma-1f6b3a?style=for-the-badge&logo=figma&logoColor=d4af37" />
+  <img src="https://img.shields.io/badge/Postman-1f6b3a?style=for-the-badge&logo=postman&logoColor=d4af37" />
+  <img src="https://img.shields.io/badge/Webpack-1f6b3a?style=for-the-badge&logo=webpack&logoColor=d4af37" />
+  <img src="https://img.shields.io/badge/Vite-1f6b3a?style=for-the-badge&logo=vite&logoColor=d4af37" />
 </p>
 </details>
 
 ---
 
-## 📊 CHRONICLES OF CONQUEST
+## 🐍 SCHEMES IN MOTION
+
+> *My finest illusions, each one starred, naturally. Who else would star them first?*
+
+| Scheme | The trick | Spells used |
+|:--|:--|:--|
+| [**ClaimCheck**](https://github.com/raahuldatta/ClaimCheck) | Full-stack event ticket booking system. | `React · Express · Prisma · TypeScript` |
+| [**Ember**](https://github.com/raahuldatta/Ember) | First-pass investigation workspace for on-call engineers. Gathers incidents, drafts evidence-backed root-cause hypotheses, and never runs a production change without a human's approval. | `TypeScript` |
+| [**Lumora**](https://github.com/raahuldatta/Lumora) | Lumora.ai, an autonomous trading application powered by Gemini AI. | `TypeScript · Gemini AI` |
+| [**Watchify**](https://github.com/raahuldatta/Watchify) | AI-powered movie recommendation platform. | `Next.js · React · TypeScript · TMDb/IMDb APIs` |
+| [**WotNot_whatsApp**](https://github.com/raahuldatta/WotNot_whatsApp) | WhatsApp Business API platform: messaging, contact management, broadcast campaigns and WooCommerce sync. | `FastAPI · Vue.js · Clerk` |
+| [**DNA Sequencing (ML & DL)**](https://github.com/raahuldatta/DNA-Sequencing-using-Machine-Learning-and-Deep-Learning-Algorithms) | DNA sequence classification across human, chimpanzee and dog genomes with ML and deep-learning models. | `Python · ML · Deep Learning` |
+| [**portfolio**](https://github.com/raahuldatta/portfolio) | Personal developer portfolio covering FastAPI backends, cloud infra, RAG pipelines and agentic AI systems. | `Next.js · Tailwind CSS · TypeScript` |
+
+### 💎 TREASURES I'VE PILFERED
+
+> *Other people's brilliance, admired from a safe distance and starred.*
+
+| Treasure | Why I took it | Worth · Stack |
+|:--|:--|:--|
+| [**hindsight**](https://github.com/hindsightai/hindsight)<br/><sub>by hindsightai</sub> | Agent memory that learns: long-term memory for AI agents. I also keep a fork of it. | <img src="https://img.shields.io/github/stars/hindsightai/hindsight?style=flat-square&label=%E2%98%85&labelColor=0a0f0a&color=1f6b3a" /><br/>`Python` |
+| [**ponytail**](https://github.com/DietrichGebert/ponytail)<br/><sub>by DietrichGebert</sub> | Makes an AI agent think like the laziest senior dev in the room, because the best code is the code you never write. | <img src="https://img.shields.io/github/stars/DietrichGebert/ponytail?style=flat-square&label=%E2%98%85&labelColor=0a0f0a&color=1f6b3a" /><br/>`JavaScript` |
+| [**garden-skills**](https://github.com/ConardLi/garden-skills)<br/><sub>by ConardLi</sub> | Open-source collection of agent Skills: web design, knowledge retrieval, image generation and more. | <img src="https://img.shields.io/github/stars/ConardLi/garden-skills?style=flat-square&label=%E2%98%85&labelColor=0a0f0a&color=1f6b3a" /><br/>`JavaScript` |
+
+---
+
+## 📊 THE LEDGER OF MISCHIEF
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=raahuldatta&show_icons=true&include_all_commits=true&count_private=true&bg_color=0b0f0c&title_color=4caf50&icon_color=c5a572&text_color=c9d1c3&border_color=1b4d2b&custom_title=Raahuldatta%27s%20Dominion" height="165" alt="Stats" />
-  <img src="https://streak-stats.demolab.com/?user=raahuldatta&background=0b0f0c&border=1b4d2b&stroke=1b4d2b&ring=4caf50&fire=c5a572&currStreakNum=c9d1c3&sideNums=c9d1c3&currStreakLabel=4caf50&sideLabels=4caf50&dates=6b7a6e&cache_seconds=86400" height="165" alt="Streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=raahuldatta&show_icons=true&include_all_commits=true&count_private=true&bg_color=0a0f0a&title_color=d4af37&icon_color=3fa564&text_color=d8e6d0&border_color=1f6b3a&custom_title=Schemes%20Executed" height="165" alt="Stats" />
+  <img src="https://streak-stats.demolab.com/?user=raahuldatta&background=0a0f0a&border=1f6b3a&stroke=1f6b3a&ring=d4af37&fire=3fa564&currStreakNum=d8e6d0&sideNums=d8e6d0&currStreakLabel=d4af37&sideLabels=d4af37&dates=7d8f7a&cache_seconds=86400" height="165" alt="Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=raahuldatta&layout=compact&langs_count=8&bg_color=0b0f0c&title_color=4caf50&text_color=c9d1c3&border_color=1b4d2b&custom_title=Tongues%20of%20Command" height="165" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=raahuldatta&layout=compact&langs_count=8&bg_color=0a0f0a&title_color=d4af37&text_color=d8e6d0&border_color=1f6b3a&custom_title=Silver%20Tongues" height="165" alt="Top Languages" />
 </p>
 
-### 🏆 Spoils of War
+### 👑 Stolen Crowns
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=raahuldatta&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=7" alt="Trophies" />
 </p>
 
-### ⚡ The March of the Legions
+### 🌀 The Sacred Timeline
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=raahuldatta&bg_color=0b0f0c&color=c9d1c3&line=4caf50&point=c5a572&area=true&area_color=1b4d2b&hide_border=true&custom_title=Campaign%20Activity" width="100%" alt="Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=raahuldatta&bg_color=0a0f0a&color=d8e6d0&line=3fa564&point=d4af37&area=true&area_color=1f6b3a&hide_border=true&custom_title=Branches%20of%20the%20Sacred%20Timeline" width="100%" alt="Activity Graph" />
 </p>
 
 ---
 
-## 📜 LAWS OF THE REALM
+## 🎭 THE TRICKSTER'S CODE
 
-| # | Law | Penalty for Disobedience |
-|:-:|:----|:-------------------------|
-| I | All PRs shall be reviewed | Eternal `git blame` |
-| II | `console.log` shall not reach production | Banishment to legacy code |
-| III | Tests shall pass before merge | Rewrite in COBOL |
-| IV | The `main` branch is sacred | Force-push privileges revoked |
-| V | Documentation is mandatory | Exile to a world without Stack Overflow |
+| # | Rule | What Actually Happens |
+|:-:|:-----|:----------------------|
+| I | Always trust the trickster | The tests pass. Suspiciously. |
+| II | Never reveal the full plan | It's called "agile". |
+| III | Every bug is a feature in disguise | Closed as *working as intended* |
+| IV | Branch freely; the timeline can take it | 47 open branches named `final-v2-real` |
+| V | Fall gracefully | `try { everything } catch { charm }` |
 
 ---
 
-## 🛡️ SEEK AN AUDIENCE
+## 🐍 SUMMON THE TRICKSTER
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Petition%20the%20Throne-0b0f0c?style=for-the-badge&logo=linkedin&logoColor=c5a572&labelColor=1b4d2b" /></a>
-  <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Gmail-Send%20a%20Royal%20Missive-0b0f0c?style=for-the-badge&logo=gmail&logoColor=c5a572&labelColor=1b4d2b" /></a>
-  <a href="https://github.com/raahuldatta?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Survey%20the%20Kingdom-0b0f0c?style=for-the-badge&logo=github&logoColor=c5a572&labelColor=1b4d2b" /></a>
+  <a href="https://www.linkedin.com/in/raahul-datta" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Strike%20a%20Bargain-0a0f0a?style=for-the-badge&logo=linkedin&logoColor=d4af37&labelColor=1f6b3a" /></a>
+  <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Gmail-Send%20a%20Raven-0a0f0a?style=for-the-badge&logo=gmail&logoColor=d4af37&labelColor=1f6b3a" /></a>
+  <a href="https://github.com/raahuldatta?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Explore%20the%20Illusions-0a0f0a?style=for-the-badge&logo=github&logoColor=d4af37&labelColor=1f6b3a" /></a>
 </p>
 
 <p align="center">
-  <i>"You may star these repositories. It is a privilege, not a right."</i>
+  <i>"Star a repository, mortal. Or don't. I've already seen the variant where you did."</i>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1b4d2b,55:0f2a17,100:050805&height=120&section=footer&text=DOOM%20REIGNS%20ETERNAL&fontColor=c5a572&fontSize=26&fontAlignY=70" width="100%" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:d4af37,25:1f6b3a,65:0e3b1f,100:0a0f0a&height=120&section=footer&text=MISCHIEF%20MANAGED&fontColor=e8d27a&fontSize=26&fontAlignY=72" width="100%" alt="Footer" />
 </p>
