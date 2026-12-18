@@ -220,7 +220,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/raahul-datta" target="_blank"><img src="assets/asgard/gate-midgard.svg" width="300" alt="Midgard gate: join my shield-wall on LinkedIn" /></a>
-  <a href="mailto:you@example.com"><img src="assets/asgard/gate-raven.svg" width="300" alt="Raven Post gate: send word by email" /></a>
+  <a href="mailto:raahuldatta@gmail.com"><img src="assets/asgard/gate-raven.svg" width="300" alt="Raven Post gate: send word by email" /></a>
   <a href="https://github.com/raahuldatta?tab=repositories"><img src="assets/asgard/gate-realms.svg" width="300" alt="Nine Realms gate: explore my code on GitHub" /></a>
 </p>
 
