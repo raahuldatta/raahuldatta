@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="190" viewBox="0 0 960 190" role="img" aria-label="Crowns earned by raahuldatta">
+<style>.in{opacity:0;animation:in .6s ease-out forwards}@keyframes in{to{opacity:1}}</style>
+<rect x="1" y="1" width="958" height="188" rx="10" fill="#0a0f0a" stroke="#1f6b3a" stroke-width="2"/>
+<text x="480" y="22" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="10" fill="#8fa08a" text-anchor="middle" letter-spacing="2">RANKS: THRALL · KARL · JARL · KING · GOD</text>
+<g class="in" style="animation-delay:0s">
+<rect x="30" y="30" width="140" height="140" rx="8" fill="#0e160f" stroke="#b8c0c8" stroke-width="1.5"/>
+<path d="M70 92 L66 56 L84 72 L100 46 L116 72 L134 56 L130 92 Z" fill="#b8c0c8" fill-opacity="0.9" stroke="#b8c0c8" stroke-width="2" stroke-linejoin="round"/>
+<rect x="70" y="92" width="60" height="7" rx="2" fill="#b8c0c8"/>
+<circle cx="66" cy="56" r="3.5" fill="#0a0f0a" stroke="#b8c0c8" stroke-width="1.5"/><circle cx="100" cy="46" r="3.5" fill="#0a0f0a" stroke="#b8c0c8" stroke-width="1.5"/><circle cx="134" cy="56" r="3.5" fill="#0a0f0a" stroke="#b8c0c8" stroke-width="1.5"/>
+<text x="100" y="122" font-family="Georgia,'Times New Roman',serif" font-size="14" font-weight="700" fill="#b8c0c8" text-anchor="middle" letter-spacing="2">KARL</text>
+<text x="100" y="141" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12" fill="#d8e6d0" text-anchor="middle">Commits</text>
+<text x="100" y="158" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="11" fill="#8fa08a" text-anchor="middle">147</text></g>
+<g class="in" style="animation-delay:0.15s">
+<rect x="182" y="30" width="140" height="140" rx="8" fill="#0e160f" stroke="#a8703a" stroke-width="1.5"/>
+<path d="M222 92 L218 56 L236 72 L252 46 L268 72 L286 56 L282 92 Z" fill="#a8703a" fill-opacity="0.9" stroke="#a8703a" stroke-width="2" stroke-linejoin="round"/>
+<rect x="222" y="92" width="60" height="7" rx="2" fill="#a8703a"/>
+<circle cx="218" cy="56" r="3.5" fill="#0a0f0a" stroke="#a8703a" stroke-width="1.5"/><circle cx="252" cy="46" r="3.5" fill="#0a0f0a" stroke="#a8703a" stroke-width="1.5"/><circle cx="286" cy="56" r="3.5" fill="#0a0f0a" stroke="#a8703a" stroke-width="1.5"/>
+<text x="252" y="122" font-family="Georgia,'Times New Roman',serif" font-size="14" font-weight="700" fill="#a8703a" text-anchor="middle" letter-spacing="2">THRALL</text>
+<text x="252" y="141" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12" fill="#d8e6d0" text-anchor="middle">Stars</text>
+<text x="252" y="158" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="11" fill="#8fa08a" text-anchor="middle">8</text></g>
+<g class="in" style="animation-delay:0.3s">
+<rect x="334" y="30" width="140" height="140" rx="8" fill="#0e160f" stroke="#b8c0c8" stroke-width="1.5"/>
+<path d="M374 92 L370 56 L388 72 L404 46 L420 72 L438 56 L434 92 Z" fill="#b8c0c8" fill-opacity="0.9" stroke="#b8c0c8" stroke-width="2" stroke-linejoin="round"/>
+<rect x="374" y="92" width="60" height="7" rx="2" fill="#b8c0c8"/>
+<circle cx="370" cy="56" r="3.5" fill="#0a0f0a" stroke="#b8c0c8" stroke-width="1.5"/><circle cx="404" cy="46" r="3.5" fill="#0a0f0a" stroke="#b8c0c8" stroke-width="1.5"/><circle cx="438" cy="56" r="3.5" fill="#0a0f0a" stroke="#b8c0c8" stroke-width="1.5"/>
+<text x="404" y="122" font-family="Georgia,'Times New Roman',serif" font-size="14" font-weight="700" fill="#b8c0c8" text-anchor="middle" letter-spacing="2">KARL</text>
+<text x="404" y="141" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12" fill="#d8e6d0" text-anchor="middle">Repositories</text>
+<text x="404" y="158" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="11" fill="#8fa08a" text-anchor="middle">9</text></g>
+<g class="in" style="animation-delay:0.44999999999999996s">
+<rect x="486" y="30" width="140" height="140" rx="8" fill="#0e160f" stroke="#a8703a" stroke-width="1.5"/>
+<path d="M526 92 L522 56 L540 72 L556 46 L572 72 L590 56 L586 92 Z" fill="#a8703a" fill-opacity="0.9" stroke="#a8703a" stroke-width="2" stroke-linejoin="round"/>
+<rect x="526" y="92" width="60" height="7" rx="2" fill="#a8703a"/>
+<circle cx="522" cy="56" r="3.5" fill="#0a0f0a" stroke="#a8703a" stroke-width="1.5"/><circle cx="556" cy="46" r="3.5" fill="#0a0f0a" stroke="#a8703a" stroke-width="1.5"/><circle cx="590" cy="56" r="3.5" fill="#0a0f0a" stroke="#a8703a" stroke-width="1.5"/>
+<text x="556" y="122" font-family="Georgia,'Times New Roman',serif" font-size="14" font-weight="700" fill="#a8703a" text-anchor="middle" letter-spacing="2">THRALL</text>
+<text x="556" y="141" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12" fill="#d8e6d0" text-anchor="middle">Pull requests</text>
+<text x="556" y="158" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="11" fill="#8fa08a" text-anchor="middle">3</text></g>
+<g class="in" style="animation-delay:0.6s">
+<rect x="638" y="30" width="140" height="140" rx="8" fill="#0e160f" stroke="#a8703a" stroke-width="1.5"/>
+<path d="M678 92 L674 56 L692 72 L708 46 L724 72 L742 56 L738 92 Z" fill="#a8703a" fill-opacity="0.9" stroke="#a8703a" stroke-width="2" stroke-linejoin="round"/>
+<rect x="678" y="92" width="60" height="7" rx="2" fill="#a8703a"/>
+<circle cx="674" cy="56" r="3.5" fill="#0a0f0a" stroke="#a8703a" stroke-width="1.5"/><circle cx="708" cy="46" r="3.5" fill="#0a0f0a" stroke="#a8703a" stroke-width="1.5"/><circle cx="742" cy="56" r="3.5" fill="#0a0f0a" stroke="#a8703a" stroke-width="1.5"/>
+<text x="708" y="122" font-family="Georgia,'Times New Roman',serif" font-size="14" font-weight="700" fill="#a8703a" text-anchor="middle" letter-spacing="2">THRALL</text>
+<text x="708" y="141" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12" fill="#d8e6d0" text-anchor="middle">Followers</text>
+<text x="708" y="158" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="11" fill="#8fa08a" text-anchor="middle">3</text></g>
+<g class="in" style="animation-delay:0.75s">
+<rect x="790" y="30" width="140" height="140" rx="8" fill="#0e160f" stroke="#a8703a" stroke-width="1.5"/>
+<path d="M830 92 L826 56 L844 72 L860 46 L876 72 L894 56 L890 92 Z" fill="#a8703a" fill-opacity="0.9" stroke="#a8703a" stroke-width="2" stroke-linejoin="round"/>
+<rect x="830" y="92" width="60" height="7" rx="2" fill="#a8703a"/>
+<circle cx="826" cy="56" r="3.5" fill="#0a0f0a" stroke="#a8703a" stroke-width="1.5"/><circle cx="860" cy="46" r="3.5" fill="#0a0f0a" stroke="#a8703a" stroke-width="1.5"/><circle cx="894" cy="56" r="3.5" fill="#0a0f0a" stroke="#a8703a" stroke-width="1.5"/>
+<text x="860" y="122" font-family="Georgia,'Times New Roman',serif" font-size="14" font-weight="700" fill="#a8703a" text-anchor="middle" letter-spacing="2">THRALL</text>
+<text x="860" y="141" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12" fill="#d8e6d0" text-anchor="middle">Longest streak</text>
+<text x="860" y="158" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="11" fill="#8fa08a" text-anchor="middle">4</text></g>
+</svg>
