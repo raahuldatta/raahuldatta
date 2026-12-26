@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="467" height="205" viewBox="0 0 467 205" role="img" aria-label="Top languages for raahuldatta">
+<style>.in{opacity:0;animation:in .6s ease-out forwards}@keyframes in{to{opacity:1}}
+.glow{animation:gl 3s ease-in-out infinite}@keyframes gl{50%{opacity:.55}}</style>
+<rect x="1" y="1" width="465" height="203" rx="10" fill="#0a0f0a" stroke="#1f6b3a" stroke-width="2"/>
+<rect x="6" y="6" width="455" height="193" rx="7" fill="none" stroke="#1a2a1c" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="24" y="38" font-family="Georgia,'Times New Roman',serif" font-size="19" font-weight="700" fill="#d4af37" letter-spacing="1.5">Silver Tongues</text>
+<clipPath id="bc"><rect x="24" y="56" width="419" height="10" rx="5"/></clipPath><g clip-path="url(#bc)"><rect x="24.0" y="56" width="211.6" height="10" fill="#3178c6"/><rect x="235.6" y="56" width="123.8" height="10" fill="#41b883"/><rect x="359.4" y="56" width="47.9" height="10" fill="#3572A5"/><rect x="407.3" y="56" width="16.6" height="10" fill="#f1e05a"/><rect x="423.8" y="56" width="12.2" height="10" fill="#663399"/><rect x="436.0" y="56" width="6.2" height="10" fill="#DA5B0B"/><rect x="442.2" y="56" width="2.0" height="10" fill="#e34c26"/><rect x="444.2" y="56" width="2.0" height="10" fill="#89e051"/></g><g class="in" style="animation-delay:0s"><circle cx="30" cy="90" r="6" fill="#3178c6"/>
+<text x="44" y="94" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#d8e6d0">TypeScript</text>
+<text x="219" y="94" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12" fill="#8fa08a" text-anchor="end">50.5%</text></g>
+<g class="in" style="animation-delay:0.1s"><circle cx="245" cy="90" r="6" fill="#41b883"/>
+<text x="259" y="94" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#d8e6d0">Vue</text>
+<text x="434" y="94" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12" fill="#8fa08a" text-anchor="end">29.5%</text></g>
+<g class="in" style="animation-delay:0.2s"><circle cx="30" cy="116" r="6" fill="#3572A5"/>
+<text x="44" y="120" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#d8e6d0">Python</text>
+<text x="219" y="120" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12" fill="#8fa08a" text-anchor="end">11.4%</text></g>
+<g class="in" style="animation-delay:0.30000000000000004s"><circle cx="245" cy="116" r="6" fill="#f1e05a"/>
+<text x="259" y="120" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#d8e6d0">JavaScript</text>
+<text x="434" y="120" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12" fill="#8fa08a" text-anchor="end">4.0%</text></g>
+<g class="in" style="animation-delay:0.4s"><circle cx="30" cy="142" r="6" fill="#663399"/>
+<text x="44" y="146" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#d8e6d0">CSS</text>
+<text x="219" y="146" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12" fill="#8fa08a" text-anchor="end">2.9%</text></g>
+<g class="in" style="animation-delay:0.5s"><circle cx="245" cy="142" r="6" fill="#DA5B0B"/>
+<text x="259" y="146" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#d8e6d0">Jupyter Notebook</text>
+<text x="434" y="146" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12" fill="#8fa08a" text-anchor="end">1.5%</text></g>
+<g class="in" style="animation-delay:0.6000000000000001s"><circle cx="30" cy="168" r="6" fill="#e34c26"/>
+<text x="44" y="172" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#d8e6d0">HTML</text>
+<text x="219" y="172" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12" fill="#8fa08a" text-anchor="end">0.1%</text></g>
+<g class="in" style="animation-delay:0.7000000000000001s"><circle cx="245" cy="168" r="6" fill="#89e051"/>
+<text x="259" y="172" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#d8e6d0">Shell</text>
+<text x="434" y="172" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12" fill="#8fa08a" text-anchor="end">0.1%</text></g>
+</svg>
